@@ -1,4 +1,4 @@
-# Laravel 12 提供了一種精簡作業的巢狀資料處理方法
+# Laravel 13 提供了一種精簡作業的巢狀資料處理方法
 
 引入 hi-folks 的 data-block 套件來擴增提供了一種精簡作業的巢狀資料處理方法，方便使用者輕鬆管理、查詢、篩選和設定巢狀資料結構。
 
@@ -26,5 +26,5 @@ $ php artisan migrate
 ----
 
 ## 畫面截圖
-![](https://i.imgur.com/PN8z2E3.png)
+![](https://i.imgur.com/yEynoZB.png)
 > 輕鬆查詢角色巢狀資料結構
